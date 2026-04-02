@@ -166,7 +166,7 @@ function RootRoute() {
         <div className="page-inner home-grid-simple">
           <section className="hero-card">
             <div className="stack-sm">
-              <div className="eyebrow">Personal corner</div>
+              <div className="eyebrow">LetterBox</div>
               <h1 className="hero-title">{DEFAULT_PROFILE.hero_title}</h1>
               <p className="hero-subtitle">{DEFAULT_PROFILE.hero_subtitle}</p>
               <p className="body-copy">{DEFAULT_PROFILE.bio}</p>

@@ -155,7 +155,7 @@ begin
     coalesce(nullif(next_display_name, ''), normalized_username),
     '',
     '#f4f4f5',
-    'Welcome to my space',
+    'Welcome to LetterBox',
     'Part diary, part mood board, part home page.',
     '',
     '',

@@ -24,9 +24,9 @@ export function OnboardingPanel({
       <div className="page-inner home-grid-simple">
         <Card className="hero-card">
           <CardHeader>
-            <CardTitle>Claim your public handle</CardTitle>
+            <CardTitle>LetterBox</CardTitle>
             <p className="editor-intro">
-              Your handle is unique and becomes part of your public link. Pick something that feels like yours and easy to share.
+              Claim your public handle. It becomes part of your LetterBox link, so pick something that feels like yours and easy to share.
             </p>
           </CardHeader>
           <CardContent className="stack-md">

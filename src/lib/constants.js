@@ -7,7 +7,7 @@ export const DEFAULT_PROFILE = {
   display_name: "midnightletters",
   bio: "A personal corner for thoughts, moods, visuals, and things worth keeping.",
   theme_color: "#f4f4f5",
-  hero_title: "Welcome to my space",
+  hero_title: "Welcome to LetterBox",
   hero_subtitle: "Part diary, part mood board, part home page.",
   favorite_things: "night drives, film photos, old websites, playlists, coffee",
   avatar_url: DEFAULT_AVATAR,

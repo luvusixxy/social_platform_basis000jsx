@@ -1,6 +1,6 @@
-# Personal Blog MVP
+# LetterBox
 
-Production-style MVP for a personal blog and living board using React, Vite, Supabase Auth, Postgres, and Storage.
+LetterBox is a production-style scrapbook profile MVP built with React, Vite, Supabase Auth, Postgres, and Storage.
 
 ## What is in this repo
 

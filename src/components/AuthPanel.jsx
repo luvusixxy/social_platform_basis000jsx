@@ -68,8 +68,8 @@ export function AuthPanel({ onSignIn, onSignUp, checkUsernameAvailability, disab
   return (
     <Card className="auth-card">
       <CardHeader>
-        <CardTitle>Come back inside</CardTitle>
-        <p className="muted-copy">Sign in to keep tending the room, moving things around, and leaving new pieces behind.</p>
+        <CardTitle>LetterBox</CardTitle>
+        <p className="muted-copy">Come back inside and keep tending the room, moving things around, and leaving new pieces behind.</p>
       </CardHeader>
       <CardContent>
         {!hasSupabaseEnv ? <Banner tone="warning">Supabase env vars are missing. The public preview still works with seeded content.</Banner> : null}

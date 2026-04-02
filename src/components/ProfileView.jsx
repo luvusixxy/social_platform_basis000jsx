@@ -189,7 +189,7 @@ export function ProfileView({
       <div className="page-inner">
         <div className="topbar">
           <div>
-            <div className="eyebrow">Personal corner</div>
+            <div className="eyebrow">LetterBox</div>
             <div className="page-handle">@{profile?.username || "profile"}</div>
           </div>
           {isOwner ? (
